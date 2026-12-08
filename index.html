@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เทวัญ ประทุมรัตน์ · Tewan Prathumrat — Portfolio</title>
+<meta name="description" content="Portfolio ของเทวัญ ประทุมรัตน์ Junior Web Developer (Frontend / Full-Stack)">
+<meta property="og:title" content="Tewan Prathumrat — Web Developer Portfolio">
+<meta property="og:image" content="https://tewan0.github.io/img/scansip.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f4e79'/><text x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>T</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">Tewan<span>.</span></a>
+    <nav>
+      <a href="#projects"><span class="th">ผลงาน</span><span class="en">Projects</span></a>
+      <a href="#skills"><span class="th">ทักษะ</span><span class="en">Skills</span></a>
+      <a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="th">TH</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <img class="photo" src="img/photo.jpg" alt="Tewan Prathumrat" width="426" height="499">
+      <div>
+        <p class="eyebrow"><span class="th">สวัสดีครับ ผม</span><span class="en">Hi, I'm</span></p>
+        <h1><span class="th">เทวัญ ประทุมรัตน์</span><span class="en">Tewan Prathumrat</span></h1>
+        <p class="role"><span class="th">นักพัฒนาเว็บ · Frontend / Full-Stack Developer</span><span class="en">Web Developer · Frontend / Full-Stack</span></p>
+        <p class="lead">
+          <span class="th">สำเร็จการศึกษาสาขาเทคโนโลยีดิจิทัลและนวัตกรรม มหาวิทยาลัยเอเชียอาคเนย์ ชอบพัฒนาเว็บแอปพลิเคชันครบทั้งฝั่ง Frontend และ Backend ตั้งแต่ออกแบบฐานข้อมูลจนนำขึ้นใช้งานจริง มีประสบการณ์ฝึกงานด้านการสร้าง AI Chatbot ที่ BOTNOI Group กำลังมองหาตำแหน่ง Junior Web Developer</span>
+          <span class="en">Graduate in Digital Technology and Innovation from Southeast Asia University. I build full-stack web applications, from database design to deploying them for real use. I have internship experience building AI chatbots at BOTNOI Group, and I am looking for a junior web developer role.</span>
+        </p>
+        <div class="actions">
+          <a class="btn primary th" href="resume/Resume_TH.pdf" download>ดาวน์โหลด Resume</a>
+          <a class="btn primary en" href="resume/Resume_EN.pdf" download>Download Resume</a>
+          <a class="btn" href="https://github.com/Tewan0" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="mailto:nawutse7878@gmail.com"><span class="th">ส่งอีเมล</span><span class="en">Email me</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="wrap">
+    <h2><span class="th">ผลงานเด่น</span><span class="en">Featured Projects</span></h2>
+
+    <article class="project">
+      <a class="shot" href="https://project-scansip.vercel.app" target="_blank" rel="noopener"><img src="img/scansip.jpg" alt="ScanSip screenshot" loading="lazy" width="1280" height="800"></a>
+      <div class="body">
+        <h3>ScanSip <small><span class="th">ระบบสั่งอาหารผ่าน QR และบริหารร้านอาหาร</span><span class="en">QR Ordering &amp; Restaurant Management</span></small></h3>
+        <ul>
+          <li><span class="th">ลูกค้าสแกน QR ที่โต๊ะเพื่อดูเมนูและสั่งอาหาร มีผู้ช่วยแชท AI ที่ใช้ Gemini API</span><span class="en">Customers scan the QR code on their table to browse the menu and order, with an AI chat assistant powered by the Gemini API.</span></li>
+          <li><span class="th">แยกหน้าจอตามบทบาท: เจ้าของร้าน, หน้าร้าน (ผังโต๊ะ ปิดบิล รับเงินสด/โอน) และหน้าจอครัว</span><span class="en">Role-based workspaces: owner dashboard, front desk (table map, bills, cash/transfer) and a kitchen screen.</span></li>
+          <li><span class="th">เป็นผู้พัฒนาหลัก (91 จาก 94 commits) ออกแบบฐานข้อมูลด้วย Drizzle ORM และ Row-Level Security ของ Supabase</span><span class="en">Main developer (91 of 94 commits), including the database schema with Drizzle ORM and Supabase row-level security.</span></li>
+        </ul>
+        <p class="tags"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Supabase</span><span>Drizzle ORM</span><span>Tailwind CSS</span><span>Gemini API</span></p>
+        <p class="links"><a class="btn small primary" href="https://project-scansip.vercel.app" target="_blank" rel="noopener"><span class="th">ลองใช้งาน</span><span class="en">Live demo</span></a> <a class="btn small" href="https://github.com/Tewan0/project_scansip" target="_blank" rel="noopener"><span class="th">ดูโค้ด</span><span class="en">Code</span></a></p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shot noimg" aria-hidden="true"><div><b>FairPick</b><span>Go · Fiber · PostgreSQL</span></div></div>
+      <div class="body">
+        <h3>FairPick <small><span class="th">ระบบสุ่มเรียกตอบและเช็กชื่อในชั้นเรียน</span><span class="en">Classroom Picker &amp; Attendance</span></small></h3>
+        <ul>
+          <li><span class="th">เขียน REST API ด้วย Go สำหรับรายวิชา นักศึกษา คาบเรียน การเช็กชื่อ และสถิติ พร้อม unit test ของ handler</span><span class="en">REST API in Go for courses, students, class sessions, attendance and statistics, with unit tests for the handlers.</span></li>
+          <li><span class="th">สุ่มได้ 2 โหมด: ถ่วงน้ำหนัก (คนที่ถูกเรียกน้อยมีโอกาสสูงกว่า) และไม่ซ้ำในแต่ละรอบ ใช้การสุ่มแบบ cryptographic</span><span class="en">Two picking modes: weighted (students picked less get a higher chance) and no-repeat rounds, using cryptographic randomness.</span></li>
+          <li><span class="th">นำเข้ารายชื่อนักศึกษาจากไฟล์ และแสดงสถิติรายวิชาและรายบุคคล</span><span class="en">Imports student lists from a file and shows statistics per course and per student.</span></li>
+        </ul>
+        <p class="tags"><span>Go</span><span>Fiber</span><span>GORM</span><span>PostgreSQL</span><span>Next.js 15</span><span>Tailwind CSS</span></p>
+        <p class="links"><a class="btn small" href="https://github.com/Tewan0/FairPick" target="_blank" rel="noopener"><span class="th">ดูโค้ด</span><span class="en">Code</span></a></p>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="shot" href="https://coffee-shop-management-system-lac.vercel.app" target="_blank" rel="noopener"><img src="img/brewcraft.jpg" alt="BrewCraft screenshot" loading="lazy" width="1280" height="800"></a>
+      <div class="body">
+        <h3>BrewCraft <small><span class="th">ระบบบริหารร้านกาแฟ</span><span class="en">Coffee Shop POS</span></small></h3>
+        <ul>
+          <li><span class="th">หน้าขายหน้าร้าน (POS) รับเงินสดและ QR พิมพ์ใบเสร็จได้ พร้อมจัดการเมนูและดูประวัติการขาย</span><span class="en">Point-of-sale screen with cash and QR payment and receipt printing, plus menu management and sales history.</span></li>
+          <li><span class="th">Dashboard กราฟยอดขาย 7 วัน จำกัดสิทธิ์เฉพาะเจ้าของร้านผ่าน Google Sign-In</span><span class="en">Dashboard with a 7-day sales chart; owner-only access through Google Sign-In.</span></li>
+          <li><span class="th">คำนวณราคาที่ฝั่งเซิร์ฟเวอร์ และเก็บเป็นหน่วยสตางค์เพื่อกันปัดเศษผิด</span><span class="en">Prices are calculated on the server and stored as integer satang to avoid rounding errors.</span></li>
+        </ul>
+        <p class="tags"><span>Next.js 15</span><span>Go</span><span>Firebase</span><span>Tailwind CSS</span><span>Recharts</span></p>
+        <p class="links"><a class="btn small primary" href="https://coffee-shop-management-system-lac.vercel.app" target="_blank" rel="noopener"><span class="th">ลองใช้งาน</span><span class="en">Live demo</span></a> <a class="btn small" href="https://github.com/Tewan0/coffee-shop-management-system" target="_blank" rel="noopener"><span class="th">ดูโค้ด</span><span class="en">Code</span></a></p>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="shot" href="https://proximity-link.vercel.app" target="_blank" rel="noopener"><img src="img/proximity.jpg" alt="Proximity Link screenshot" loading="lazy" width="1280" height="800"></a>
+      <div class="body">
+        <h3>Proximity Link <small><span class="th">เว็บแอปชุมชนออนไลน์ (ทีม 3 คน)</span><span class="en">Community Web App (team of 3)</span></small></h3>
+        <ul>
+          <li><span class="th">เว็บแอปชุมชนที่มีกลุ่ม โพสต์ คอมเมนต์ และปฏิทินกิจกรรมของกลุ่ม</span><span class="en">Online community app with groups, posts, comments and a group calendar.</span></li>
+          <li><span class="th">รับผิดชอบหน้า Home และ Profile และตกแต่ง UI ของคอมโพเนนต์ต่าง ๆ (23 commits)</span><span class="en">Built the Home and Profile pages and styled the UI components (23 commits).</span></li>
+        </ul>
+        <p class="tags"><span>Next.js 16</span><span>Supabase</span><span>Tailwind CSS</span></p>
+        <p class="links"><a class="btn small primary" href="https://proximity-link.vercel.app" target="_blank" rel="noopener"><span class="th">ลองใช้งาน</span><span class="en">Live demo</span></a> <a class="btn small" href="https://github.com/Tewan0/proximity-link" target="_blank" rel="noopener"><span class="th">ดูโค้ด</span><span class="en">Code</span></a></p>
+      </div>
+    </article>
+
+    <h2><span class="th">งานอื่น ๆ</span><span class="en">More Work</span></h2>
+    <div class="cards">
+      <a class="card" href="https://next-manage-task-firebase-app-omega.vercel.app" target="_blank" rel="noopener">
+        <img src="img/taskfb.jpg" alt="" loading="lazy" width="1280" height="800">
+        <b>Manage Task App</b>
+        <span class="th">เว็บจัดการงานที่ต้องทำ เพิ่ม แก้ไข ลบ พร้อมเก็บข้อมูลบน Firebase</span><span class="en">To-do manager with create, edit and delete, backed by Firebase.</span>
+        <small>Next.js · Firebase · Tailwind CSS</small>
+      </a>
+      <a class="card" href="https://next-food-tracker-app-ten.vercel.app" target="_blank" rel="noopener">
+        <img src="img/food.jpg" alt="" loading="lazy" width="1280" height="800">
+        <b>Food Tracker</b>
+        <span class="th">เว็บบันทึกมื้ออาหาร มีระบบสมัครสมาชิกและเข้าสู่ระบบ</span><span class="en">Meal logging app with sign-up and login.</span>
+        <small>Next.js · Supabase · Tailwind CSS</small>
+      </a>
+      <a class="card text" href="https://github.com/Tewan0?tab=repositories" target="_blank" rel="noopener">
+        <b><span class="th">แอปมือถือและ Backend</span><span class="en">Mobile &amp; Backend</span></b>
+        <span class="th">งานฝึกด้วย React Native (Expo), Flutter และ Go (Fiber, GORM) รวมแล้วกว่า 40 repo บน GitHub</span><span class="en">Practice apps in React Native (Expo), Flutter and Go (Fiber, GORM) — 40+ repositories on GitHub.</span>
+        <small><span class="th">ดูทั้งหมดบน GitHub →</span><span class="en">See all on GitHub →</span></small>
+      </a>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap two-col">
+    <div>
+      <h2><span class="th">ทักษะ</span><span class="en">Skills</span></h2>
+      <dl class="skills">
+        <dt><span class="th">ภาษาโปรแกรม</span><span class="en">Languages</span></dt><dd>TypeScript, JavaScript, Go, HTML, CSS, SQL, Python <span class="th">(พื้นฐาน)</span><span class="en">(basic)</span></dd>
+        <dt>Frontend</dt><dd>Next.js, React, Tailwind CSS</dd>
+        <dt>Backend</dt><dd>Go (Fiber), REST API, GORM, Drizzle ORM</dd>
+        <dt><span class="th">ฐานข้อมูล</span><span class="en">Database</span></dt><dd>PostgreSQL, Supabase, Firebase, MySQL</dd>
+        <dt>Mobile <span class="th">(พื้นฐาน)</span><span class="en">(basic)</span></dt><dd>React Native (Expo), Flutter</dd>
+        <dt><span class="th">เครื่องมือ AI</span><span class="en">AI Tools</span></dt><dd>Gemini, ChatGPT, Claude <span class="th">และอื่น ๆ</span><span class="en">and others</span></dd>
+        <dt><span class="th">เครื่องมือ</span><span class="en">Tools</span></dt><dd>Git, GitHub, Vercel, VS Code</dd>
+      </dl>
+    </div>
+    <div>
+      <h2><span class="th">ประสบการณ์</span><span class="en">Experience</span></h2>
+      <div class="exp">
+        <b><span class="th">AI Engineer (นักศึกษาฝึกงาน)</span><span class="en">AI Engineer (Intern)</span></b>
+        <span class="muted"><span class="th">บริษัท ไอบอทน้อย จำกัด (BOTNOI Group) · พ.ค. – ก.ค. 2569</span><span class="en">BOTNOI Group (iBotnoi Co., Ltd.) · May – Jul 2026</span></span>
+        <p><span class="th">ช่วยพัฒนา AI Chatbot โดยใช้เครื่องมือสร้างแชทบอทของบริษัท</span><span class="en">Helped develop AI chatbots using the company's in-house chatbot-building tools.</span></p>
+      </div>
+      <h2><span class="th">การศึกษา</span><span class="en">Education</span></h2>
+      <div class="exp">
+        <b><span class="th">มหาวิทยาลัยเอเชียอาคเนย์</span><span class="en">Southeast Asia University</span></b>
+        <span class="muted"><span class="th">สาขาเทคโนโลยีดิจิทัลและนวัตกรรม · 2566 – 2569</span><span class="en">Digital Technology and Innovation · 2023 – 2026</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2><span class="th">ติดต่อ</span><span class="en">Get in touch</span></h2>
+      <p><span class="th">สนใจร่วมงาน หรืออยากคุยเพิ่มเติม ติดต่อได้เลยครับ</span><span class="en">Interested in working together? I'd love to hear from you.</span></p>
+      <div class="contact-list">
+        <a href="mailto:nawutse7878@gmail.com">nawutse7878@gmail.com</a>
+        <a href="https://github.com/Tewan0" target="_blank" rel="noopener">github.com/Tewan0</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">© 2026 Tewan Prathumrat</footer>
+</body>
+</html>
